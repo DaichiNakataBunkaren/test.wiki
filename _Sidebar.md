@@ -1,2 +1,1 @@
 *[[home]]<br>
-*[[_Sidebar]] 
