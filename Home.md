@@ -1,15 +1,5 @@
 # 日本文化厚生農業協同組合連合会(文化連)
-## 下のURLをクリックすると、文化連のwebサイトに移動します
-### [文化連webサイト](https://www.bunkaren.or.jp/)
-**<br>この画像と同じものが表示されます。**
-<br>
-_test_
-test
-![test](https://user-images.githubusercontent.com/104753119/185012529-c9177470-2144-4206-9356-afe6177829e2.png)
-* * abc
-1. def
-> ghi
-***
+## 文化連に関するサイトをまとめました
+### [文化連公式webサイト](https://www.bunkaren.or.jp/)
+### [ガルーン](https://cybozu.bunkaren.or.jp/cgi-bin/cbgrn/grn.exe/message/view?cid=2019&rid=17892&mid=58469&login-submit=%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3)
 
-
-jkl
